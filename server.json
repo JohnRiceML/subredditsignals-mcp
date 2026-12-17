@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.subredditsignals/subredditsignals-mcp",
+  "description": "Remote MCP server for Reddit & X buyer-intent lead discovery, Brand & Rivals Share of Voice, competitor intelligence, pain point trends, AI-search attribution, and human-in-the-loop reply drafting.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/JohnRiceML/subredditsignals-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.subredditsignals.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Subreddit Signals API key prefixed with Bearer (e.g. Bearer ss_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
